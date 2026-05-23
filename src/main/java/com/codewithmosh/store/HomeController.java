@@ -8,8 +8,6 @@ import org.springframework.web.bind.annotation.RequestMapping;
 @Controller
 public class HomeController {
 
-    @Value("${spring.application.name=store}")
-    private String appName;
 
     @RequestMapping("/")
     public String index(){
